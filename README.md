@@ -4,13 +4,17 @@
 
 [中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-competitor)
 
-**Turn competitor customer signals into testable buyer hypotheses.** Bring: Our task, buyer hypothesis, dated competitor sources and time budget. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
+**Competitor analysis inside Claude Code, Cursor or any Skills-compatible assistant: turn competitor customer signals into testable buyer hypotheses.** Bring: Our task, buyer hypothesis, dated competitor sources and time budget. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
 ## When to use it
 
 Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
 
+
+## Need live traffic and SEO data?
+
+This skill works from the sources you bring. For live competitor traffic, SEO and pricing data in the same assistant, connect the [AnyRival MCP server](https://www.anyrival.com/docs/mcp.html) (built by the same team). Its `check_website_traffic` tool is free for signed-in accounts, up to 20 lookups a day.
 
 ## Inputs and invocation
 
