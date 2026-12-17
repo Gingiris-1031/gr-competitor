@@ -2,7 +2,7 @@
 
 # 竞品分析执行入口
 
-[English](README.md) · [技能目录](https://tools.gingiris.com/skills/zh/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-competitor)
+[English](README.md) · [技能目录](https://tools.gingiris.com/skills/zh/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-competitor) · [AnyRival](https://www.anyrival.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=gr-competitor)
 
 **在 Claude Code、Cursor 等支持 Skills 的 AI 助手里做竞品分析：把竞品客户线索变成可验证的买方假设。** 输入：我方任务、付款方假设、竞品来源与日期、时间预算。 交付：下方完整案例中的成稿、表格或行动卡，并附判断依据和验收方式。
 
