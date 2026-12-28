@@ -14,6 +14,8 @@ Use this for the concrete task above. Accounts, data and external tools depend o
 
 ## Need live traffic and SEO data?
 
+[Check one competitor’s organic search traffic](https://www.anyrival.com/tools/website-traffic-checker?utm_source=github&utm_medium=readme&utm_campaign=gr-competitor&utm_content=traffic_check). Record the country and month, then use the same settings for the next domain.
+
 This skill works from the sources you bring. For live competitor traffic, SEO and pricing data in the same assistant, connect the [AnyRival MCP server](https://www.anyrival.com/docs/mcp.html) (built by the same team). Its `check_website_traffic` tool is free for signed-in accounts, up to 20 lookups a day.
 
 ## Inputs and invocation
