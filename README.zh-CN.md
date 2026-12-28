@@ -14,6 +14,8 @@
 
 ## 需要实时流量和 SEO 数据？
 
+[查询一家竞品的自然搜索流量](https://www.anyrival.com/zh/tools/website-traffic-checker?utm_source=github&utm_medium=readme&utm_campaign=gr-competitor&utm_content=traffic_check)。记录所选国家和月份，再用相同口径查另一家。
+
 这个技能基于你提供的资料工作。如果想在同一个 AI 助手里拿到竞品的实时流量、SEO 和定价数据，可以接入 [AnyRival MCP 服务](https://www.anyrival.com/zh/docs/mcp.html)（同一团队开发）。其中 `check_website_traffic` 工具对已登录账号免费，每天最多 20 次。
 
 ## 输入与调用
